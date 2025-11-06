@@ -1,0 +1,15 @@
+name: github schedule job action workflow
+
+on: 
+ schedule:
+  - cron: "0 0 * * *"
+
+jobs:
+ run-script:
+  runs-on: ubuntu-latest
+
+  steps:
+   - name: print message running github action workflow schedule job
+     run: echo "running github action workflow schedule jon"
+   
+
